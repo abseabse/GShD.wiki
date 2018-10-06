@@ -1,4 +1,4 @@
-GTShD - the tool to make myself to be more organized and disciplined.
+GTShD - the tool to make myself be more organized and disciplined.
 
 The basic idea - Have a set of activities, that need to be measured somehow:
 * I as a user can define what the set of activities are
