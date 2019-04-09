@@ -1,3 +1,3 @@
 Forms are:
 
-1. Enter new activity;
+1. Enter a new activity;
